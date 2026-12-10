@@ -1,0 +1,32 @@
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# 示例产物（由 npm run demo 生成，不入库）
+examples/demo-*.html
+
+# 浏览器无头截图时生成的临时 profile。
+# 用 msedge --user-data-dir 指定到本目录会留下几百个缓存/Cookie 文件，
+# 绝不能提交；这里按点开头的前缀一并挡掉。
+examples/.*/
+examples/.p*/
+examples/.s*/
+examples/.e*/
+examples/.d*/
+examples/.edge-tmp/
+*.png.tmp
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.editorconfig
+.vscode/
+.idea/
+*.swp
+*~
+
+# 临时调试文件
+_*.mjs
+_*.html
+_*.js

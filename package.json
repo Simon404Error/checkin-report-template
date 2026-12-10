@@ -1,0 +1,47 @@
+{
+  "name": "checkin-report-template",
+  "version": "1.0.0",
+  "description": "把「标题 + 分区 + 行文本」渲染成一个自包含、可交互的签到 / 任务报告 HTML。零依赖，支持浅色深色主题、字号调节、分区拖动排序、折叠状态记忆、失败置顶汇总。",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": {
+    ".": "./index.mjs",
+    "./rules": "./src/rules.mjs",
+    "./theme": "./src/theme.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "src/",
+    "examples/*.mjs",
+    "examples/shot-basic.png",
+    "test/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "demo": "node examples/basic.mjs && node examples/advanced.mjs",
+    "test": "node test/rules.test.mjs && node test/render.test.mjs"
+  },
+  "keywords": [
+    "report",
+    "html",
+    "checkin",
+    "签到",
+    "template",
+    "self-contained",
+    "zero-dependency",
+    "dark-mode",
+    "dashboard",
+    "log-viewer",
+    "localstorage",
+    "no-dependencies",
+    "standalone-html",
+    "cron",
+    "automation"
+  ],
+  "author": "Simon404Error",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
